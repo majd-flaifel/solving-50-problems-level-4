@@ -13,9 +13,14 @@ void read_numbers(float& num1, float& num2, float& num3) {
 	cout << "enter number 3: ";
 	cin >> num3;
 }
-float calc_avg_of3numbers(float num1, float num2, float num3) {
-	float 	avg  = (num1 + num2 + num3)/3;
-	return float (avg);
+float calc_sum_of3numbers(float num1, float num2, float num3) {
+	float 	sum = num1 + num2 + num3;
+	return sum; // we do not need to idintify a variable we can say : return num1 + num2 + num3
+}
+	float calc_avg_of3numbers(float num1, float num2, float num3)
+{
+	
+	return float(calc_sum_of3numbers(num1, num2, num3) / 3);
 }
 void print_avg(float avg) {
 	cout << "avg= " << avg << endl;
