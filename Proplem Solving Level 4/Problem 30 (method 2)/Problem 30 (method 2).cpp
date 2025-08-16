@@ -2,10 +2,10 @@
 
 #include <iostream>
 using namespace std;
-int read_number() {
-	int num = 0;
+int read_number(string message) {
+	int num;
 	do {
-		cout << "enter +ve number: ";
+		cout << message;
 		cin >> num;
 	} while (num<0);
 	return num;
@@ -16,11 +16,11 @@ void calculate_factorial_ofNumber(int num) {
 	{
 		factorial *= i;
 	}
-	cout << "the factorial of " << num << " is: " <<factorial;
+	cout << "the factorial of " << num << " is: " <<factorial<<endl;
 	
 }
 int main()
 {
-	calculate_factorial_ofNumber(read_number());
+	calculate_factorial_ofNumber(read_number("Please enter a positive number: "));
 }
 
